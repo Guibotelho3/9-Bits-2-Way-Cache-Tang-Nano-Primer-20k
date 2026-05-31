@@ -1,0 +1,4 @@
+// Tang Nano 20K — Cache 2-Way Read-Only
+IO_LOC "clk"   4;  IO_PORT "clk"   PULL_MODE=UP IO_TYPE=LVCMOS33;
+IO_LOC "reset" 88; IO_PORT "reset" PULL_MODE=UP IO_TYPE=LVCMOS33;
+
